@@ -1,3 +1,6 @@
+import communistArt from '../assets/images/result_communist_1796726651253.jpg';
+import capitalistArt from '../assets/images/result_capitalist_1796726650240.jpg';
+
 export type IdeologyType = 'communist' | 'capitalist';
 
 export type AxisKey = 'distribution' | 'market' | 'ownership' | 'solidarity';
@@ -429,7 +432,7 @@ export const IDEOLOGY_PROFILES: Record<IdeologyType, IdeologyProfile> = {
     englishTitle: 'THE COMMUNIST ROMANTIC',
     tagline: '理想の恋人像：愛情も生活資源も、等しく分かち合う「連帯の同志」',
     manifestoQuote: '「愛とは、私的所有を解体し、ひとつのマフラーを分け合うことである。」',
-    imagePath: '/src/assets/images/result_communist_1796726651253.jpg',
+    imagePath: communistArt,
     imageAlt: '赤いマフラーを分け合いながら歩くカップルのリソグラフ風イラスト',
     imageCaption: 'Fig. 01 — 共同生活と連帯を象徴する理想のペア像',
     accentColor: '#991B1B',
@@ -467,7 +470,7 @@ export const IDEOLOGY_PROFILES: Record<IdeologyType, IdeologyProfile> = {
     englishTitle: 'THE CAPITALIST ROMANTIC',
     tagline: '理想の恋人像：魅力と実績で選ばれ続ける「自由市場の覇者」',
     manifestoQuote: '「愛とは、互いの市場価値を高め合い、最高の体験へ投資し合うことである。」',
-    imagePath: '/src/assets/images/result_capitalist_1796726650240.jpg',
+    imagePath: capitalistArt,
     imageAlt: '夜景を望むバルコニーでグラスを合わせるカップルのアールデコ風イラスト',
     imageCaption: 'Fig. 02 — 自立と投資によって輝く理想のパートナー像',
     accentColor: '#1E3A8A',

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
+import heroRomanceImg from './assets/images/hero_normal_romance_1796726828797.jpg';
 import {
   QUIZ_QUESTIONS,
   QuizOption,
@@ -188,7 +189,7 @@ export default function App() {
                 <div className="lg:col-span-5 flex flex-col">
                   <div className="flex-1 flex flex-col">
                     <EditorialArtwork
-                      src="/src/assets/images/hero_normal_romance_1796726828797.jpg"
+                      src={heroRomanceImg}
                       alt="柔らかな日差しが差し込むカフェのテーブルに置かれた2つのラテと淡いバラの花束"
                       caption="ふとしたデートの選択に、あなたの理想の恋愛観が表れます"
                       aspectClass="aspect-[4/3] lg:aspect-auto lg:h-full"
