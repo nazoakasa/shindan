@@ -1,0 +1,6 @@
+{
+  "name": "恋のイデオロギー診断 — 好きな異性のタイプ判定",
+  "description": "10の恋愛シチュエーションから、あなたの理想のパートナー像が「共産主義者」か「資本主義者」かを判定するエディトリアル診断。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
